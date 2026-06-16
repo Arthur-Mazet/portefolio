@@ -1,0 +1,98 @@
+.about {
+  padding: 100px 48px;
+}
+
+.about-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  margin-bottom: 48px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-title {
+  font-family: var(--font-title);
+  font-weight: 800;
+  font-size: 36px;
+  line-height: 1.2;
+  margin: 0 0 32px;
+  color: var(--brown);
+}
+
+.about-para {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--brown);
+  margin-bottom: 16px;
+}
+
+.about-para strong {
+  font-weight: 700;
+}
+
+.about-signature {
+  margin-top: 32px;
+}
+
+.about-signature-name {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--brown);
+  margin: 0 0 4px;
+}
+
+.about-signature-role {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: rgba(28, 20, 16, 0.5);
+  margin: 0;
+}
+
+.about-frame {
+  border: 1.5px solid var(--gold);
+  padding: 32px;
+  background-color: var(--beige-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-monogram {
+  font-family: var(--font-body);
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: rgba(28, 20, 16, 0.4);
+  text-align: center;
+  margin: 24px 0 0;
+}
+
+.about-separator {
+  height: 3px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--gold) 0px,
+    var(--gold) 6px,
+    transparent 6px,
+    transparent 8px,
+    var(--red) 8px,
+    var(--red) 14px,
+    transparent 14px,
+    transparent 16px,
+    var(--green) 16px,
+    var(--green) 22px,
+    transparent 22px,
+    transparent 24px
+  );
+}

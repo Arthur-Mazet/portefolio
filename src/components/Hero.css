@@ -1,0 +1,161 @@
+.hero {
+  position: relative;
+  padding: 140px 48px 80px;
+  overflow: hidden;
+}
+
+.hero-content {
+  max-width: 600px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Badge */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 13px;
+  color: var(--brown);
+  background-color: var(--beige-card);
+  border: 1px solid rgba(46, 125, 82, 0.25);
+  border-radius: 100px;
+  padding: 6px 14px;
+  margin-bottom: 32px;
+}
+
+.hero-badge-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--green);
+  border-radius: 50%;
+  flex-shrink: 0;
+  animation: hero-pulse 2s ease-in-out infinite;
+}
+
+@keyframes hero-pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.6);
+    opacity: 0.5;
+  }
+}
+
+/* Title */
+.hero-title {
+  font-family: var(--font-title);
+  font-weight: 800;
+  font-size: 56px;
+  line-height: 1.1;
+  margin: 0 0 12px;
+  color: var(--brown);
+}
+
+/* Subtitle */
+.hero-subtitle {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--red);
+  margin: 0 0 24px;
+}
+
+/* Accroche */
+.hero-accroche {
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(28, 20, 16, 0.75);
+  max-width: 480px;
+  margin: 0 0 40px;
+}
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-btn {
+  display: inline-flex;
+  align-items: center;
+  height: 48px;
+  padding: 0 28px;
+  border-radius: 4px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 15px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.hero-btn-primary {
+  background-color: var(--gold);
+  color: var(--brown);
+  border: 1.5px solid var(--gold);
+}
+
+.hero-btn-primary:hover {
+  background-color: #bc8c0f;
+  border-color: #bc8c0f;
+}
+
+.hero-btn-secondary {
+  background-color: transparent;
+  color: var(--brown);
+  border: 1.5px solid var(--brown);
+}
+
+.hero-btn-secondary:hover {
+  background-color: var(--brown);
+  color: var(--beige);
+}
+
+/* Decorative: large bg chakana (right) */
+.hero-deco-bg {
+  position: absolute;
+  right: 48px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 320px;
+  opacity: 0.06;
+  color: var(--brown);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-deco-bg svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  fill: var(--brown);
+}
+
+/* Decorative: small top-left chakana with gold square border */
+.hero-deco-topleft {
+  position: absolute;
+  top: 88px;
+  left: 32px;
+  width: 52px;
+  height: 52px;
+  border: 1.5px solid var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  opacity: 0.5;
+  color: var(--gold);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-deco-topleft svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}

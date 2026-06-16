@@ -1,0 +1,105 @@
+.contact {
+  padding: 100px 48px;
+  background-color: var(--beige-dark);
+  text-align: center;
+}
+
+.contact-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+
+.contact-title {
+  font-family: var(--font-title);
+  font-weight: 800;
+  font-size: 48px;
+  color: var(--brown);
+  margin: 0 0 16px;
+}
+
+.contact-text {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(28, 20, 16, 0.7);
+  max-width: 520px;
+  margin: 0 auto 40px;
+}
+
+.contact-email {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--brown);
+  text-decoration: none;
+  display: block;
+  margin-bottom: 40px;
+  transition: color 0.2s ease;
+}
+
+.contact-email:hover {
+  color: var(--gold);
+}
+
+.contact-socials {
+  display: inline-flex;
+  gap: 16px;
+}
+
+.contact-social-btn {
+  width: 48px;
+  height: 48px;
+  border: 1.5px solid var(--brown);
+  border-radius: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brown);
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-social-btn:hover {
+  background-color: var(--brown);
+  color: var(--beige);
+  border-color: var(--brown);
+}
+
+.contact-footer {
+  margin-top: 64px;
+}
+
+.contact-separator {
+  height: 3px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--gold) 0px,
+    var(--gold) 6px,
+    transparent 6px,
+    transparent 8px,
+    var(--red) 8px,
+    var(--red) 14px,
+    transparent 14px,
+    transparent 16px,
+    var(--green) 16px,
+    var(--green) 22px,
+    transparent 22px,
+    transparent 24px
+  );
+}
+
+.contact-copyright {
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: rgba(28, 20, 16, 0.4);
+  margin: 24px 0 0;
+  padding-bottom: 40px;
+}

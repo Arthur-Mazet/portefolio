@@ -1,0 +1,95 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 100;
+}
+
+.navbar-stripe {
+  height: 3px;
+  background: repeating-linear-gradient(
+    to right,
+    var(--gold) 0px,
+    var(--gold) 6px,
+    var(--red) 6px,
+    var(--red) 12px,
+    var(--green) 12px,
+    var(--green) 18px
+  );
+}
+
+.navbar-inner {
+  height: 64px;
+  padding: 0 48px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(245, 240, 232, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(212, 160, 23, 0.3);
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--brown);
+  text-decoration: none;
+}
+
+.navbar-logo svg {
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-links a {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--brown);
+  text-decoration: none;
+  position: relative;
+}
+
+.navbar-links a:not(.navbar-cta)::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.navbar-links a:not(.navbar-cta):hover::after {
+  transform: scaleX(1);
+}
+
+.navbar-cta {
+  border: 1.5px solid var(--brown);
+  padding: 8px 20px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar-cta:hover {
+  background-color: var(--brown);
+  color: var(--beige);
+}

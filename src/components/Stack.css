@@ -1,0 +1,86 @@
+.stack {
+  padding: 100px 48px;
+  background-color: var(--beige-dark);
+}
+
+.stack-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: var(--gold);
+  margin-bottom: 24px;
+}
+
+.stack-title {
+  font-family: var(--font-title);
+  font-weight: 800;
+  font-size: 40px;
+  color: var(--brown);
+  margin: 0 0 12px;
+}
+
+.stack-subtitle {
+  font-size: 15px;
+  color: rgba(28, 20, 16, 0.6);
+  margin: 0 0 56px;
+}
+
+.stack-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.stack-card {
+  background-color: var(--beige-card);
+  border: 1px solid rgba(28, 20, 16, 0.08);
+  border-radius: 6px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--green);
+  transition: border-color 0.2s ease;
+}
+
+.stack-card:hover {
+  border-color: var(--gold);
+}
+
+.stack-card-name {
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--brown);
+  margin: 0 0 2px;
+}
+
+.stack-card-label {
+  font-family: var(--font-body);
+  font-size: 12px;
+  color: rgba(28, 20, 16, 0.5);
+  margin: 0;
+}
+
+.stack-separator {
+  height: 3px;
+  background: repeating-linear-gradient(
+    90deg,
+    var(--gold) 0px,
+    var(--gold) 6px,
+    transparent 6px,
+    transparent 8px,
+    var(--red) 8px,
+    var(--red) 14px,
+    transparent 14px,
+    transparent 16px,
+    var(--green) 16px,
+    var(--green) 22px,
+    transparent 22px,
+    transparent 24px
+  );
+}
